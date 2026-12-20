@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salom, English</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1cb0f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Salom English">
 <meta name="claude:search" content="A playful English course for adult beginners with the interface in Uzbek and Russian. It starts with a short level test, then follows a winding path of lessons where learners hear words, answer quizzes, build sentences, speak into the microphone for a pronunciation score with word-by-word colors and tips, drill hard sounds like th, w and h, and chat with an AI partner, earning coins, stars and streaks. A sunny 3D low-poly village with poplar trees, a turquoise dome and a little yellow bird mascot in a skullcap sets the scene. Similar to a gamified language-learning app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +50,8 @@ svg.i{width:24px;height:24px;flex:none}
 .top{position:absolute;inset:0 0 auto;z-index:6}
 .top .wrap{display:flex;align-items:center;gap:10px;padding-block:12px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:22px;margin-right:auto;background:var(--card);padding:4px 16px 4px 6px;border-radius:999px;box-shadow:0 4px 0 var(--line)}
-.brand .bird{width:42px;height:42px}
+.brand .logo{width:44px;height:44px;flex:none;filter:drop-shadow(0 2px 0 rgba(0,0,0,.12))}
+.brand .wm{color:#ff8a1f;letter-spacing:-.01em}.brand .wm b{color:light-dark(#0f93b8,#4fd8e8);font-weight:900}
 .chip{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:999px;padding:6px 14px 6px 10px;font-weight:900;font-size:18px;box-shadow:0 4px 0 var(--line)}
 .chip.bump{animation:bump .4s}
 @keyframes bump{40%{transform:scale(1.25)}}
@@ -273,7 +282,7 @@ footer{color:var(--muted);font-size:14px;padding-block:24px 40px;font-weight:700
 </head>
 <body>
 <header class="top"><div class="wrap">
- <div class="brand" id="brand">Salom, English!</div>
+ <div class="brand" id="brand"><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"> <defs> <linearGradient id="logoG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fdcc8"/><stop offset="1" stop-color="#1279c9"/></linearGradient> </defs> <rect width="512" height="512" rx="116" fill="url(#logoG)"/> <g> <g fill="#fff" opacity=".13" transform="translate(256 270)"><rect x="-150" y="-150" width="300" height="300" rx="24"/><rect x="-150" y="-150" width="300" height="300" rx="24" transform="rotate(45)"/></g> <ellipse cx="214" cy="446" rx="102" ry="15" fill="#0b3d6b" opacity=".25"/> <g transform="translate(26 92) scale(3.2)"> <path d="M50 104v6M68 104v6" stroke="#ff8a1f" stroke-width="4" stroke-linecap="round"/> <path d="M24 74L6 64l5 20z" fill="#f29e1f"/> <ellipse cx="60" cy="72" rx="38" ry="35" fill="#ffc233"/> <ellipse cx="64" cy="82" rx="24" ry="19" fill="#fff1c9"/> <path d="M36 66c-10 6-10 22 6 28 4-10 2-22-6-28z" fill="#f29e1f"/> <circle cx="50" cy="60" r="9.5" fill="#fff"/><circle cx="77" cy="60" r="9.5" fill="#fff"/><circle cx="53" cy="61" r="5" fill="#1d2a3a"/><circle cx="80" cy="61" r="5" fill="#1d2a3a"/><circle cx="55" cy="59" r="1.8" fill="#fff"/><circle cx="82" cy="59" r="1.8" fill="#fff"/> <circle cx="41" cy="73" r="5" fill="#ff8fa0" opacity=".6"/><circle cx="88" cy="73" r="5" fill="#ff8fa0" opacity=".6"/> <path d="M57 68h14l-7 9z" fill="#ff7a1a"/> <path d="M38 41l5-17h36l5 17z" fill="#1d2a3a"/><rect x="36" y="38" width="50" height="6" rx="3" fill="#1d2a3a"/> <path d="M49 37c-4-3-3-8 1-10 1 3 1 7-1 10zM61 37c-4-3-3-8 1-10 1 3 1 7-1 10zM73 37c-4-3-3-8 1-10 1 3 1 7-1 10z" fill="#fff"/> </g> <g transform="translate(300 66)"> <path d="M28 0h106a28 28 0 0 1 28 28v62a28 28 0 0 1-28 28H62L26 150l8-32h-6A28 28 0 0 1 0 90V28A28 28 0 0 1 28 0z" fill="#fff"/> <g fill="#ff8a1f"><rect x="34" y="26" width="20" height="66" rx="10"/><rect x="74" y="26" width="20" height="66" rx="10"/><rect x="40" y="49" width="48" height="19" rx="9"/><rect x="108" y="48" width="20" height="44" rx="10"/><circle cx="118" cy="31" r="11"/></g> </g> </g> </svg><span class="wm"><b>Salom,</b> English!</span></div>
  <div class="chip" id="hStreakBox" title="streak"><span id="icFire"></span><b id="hStreak">0</b></div>
  <div class="chip" id="hCoinBox" title="coins"><span id="icCoin"></span><b id="hCoin">0</b></div>
  <div class="seg" role="group" aria-label="Til / Язык"><button id="lUz" aria-pressed="true">O‘zbekcha</button><button id="lRu" aria-pressed="false">Русский</button></div>
@@ -1164,7 +1173,7 @@ const scene=(()=>{
 })();
 
 /* ---------- wiring ---------- */
-$("#brand").insertAdjacentHTML("afterbegin",bird());$("#icFire").innerHTML=IC.fire;$("#icCoin").innerHTML=IC.coin;$("#icCoin2").innerHTML=IC.coin;
+$("#icFire").innerHTML=IC.fire;$("#icCoin").innerHTML=IC.coin;$("#icCoin2").innerHTML=IC.coin;
 $("#art1").innerHTML='<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="44" fill="rgba(255,255,255,.18)"/><path d="M40 62a22 22 0 1 1 6 15" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M30 70l10-10 10 10" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 $("#art2").innerHTML=bird();
 $("#art3").innerHTML='<svg viewBox="0 0 120 120"><rect x="22" y="70" width="18" height="30" rx="4" fill="rgba(255,255,255,.55)"/><rect x="50" y="48" width="18" height="52" rx="4" fill="rgba(255,255,255,.75)"/><rect x="78" y="24" width="18" height="76" rx="4" fill="#fff"/><path d="M87 8l4 8 9 1-6 6 2 9-9-4-8 4 2-9-6-6 9-1z" fill="#ffc531"/></svg>';
